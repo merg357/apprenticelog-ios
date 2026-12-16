@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.apprenticelog",
+  "appName": "Apprentice Hours Log",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
