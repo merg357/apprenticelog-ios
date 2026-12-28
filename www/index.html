@@ -102,7 +102,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 <header id="appbar">
   <div class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 108 108"><path d="M20,62 a34,30 0 0 1 68,0 Z" fill="#fff"/><rect x="14" y="60" width="80" height="9" rx="4" fill="#F08C2E"/><rect x="48" y="24" width="12" height="14" fill="#fff"/></svg></div>
   <div><div class="t">Apprentice Hours Log</div><div class="s">OJT hours, counted exactly</div></div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" data-act="go-more">FULL EDITION</button>
 </header>
 <main>
   <section class="view" id="v-home">
@@ -128,11 +128,11 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p>It works for any trade — electrical, plumbing, HVAC, carpentry and the rest — because you define the categories yourself. It stays on this phone. No account. No cloud. No ads.</p>
     </div>
     <div class="strip"><strong>A log, not a license.</strong> This app records the hours you enter; it does not verify hours, certify training, or speak for any licensing board or employer. Your summary report is formatted for sign-off — the signatures are what make it official.</div>
-    <div class="grid2">
-      <div class="card" style="margin-bottom:0"><h3>Free</h3><div class="pill" style="margin:8px 0">FREE</div>
-        <p class="small" style="margin:6px 0">&#10003; 30 entries kept on this phone<br>&#10003; Your own work categories<br>&#10003; Total hours + progress to your goal<br>&#10003; Employer &amp; supervisor per entry</p></div>
-      <div class="card" style="margin-bottom:0"><h3>Pro</h3><div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
-        <p class="small" style="margin:6px 0">&#10003; Unlimited entries, full history<br>&#10003; Per-category breakdown<br>&#10003; Printable sign-off summary (PDF)<br>&#10003; CSV export, backup &amp; restore</p></div>
+    <div class="card">
+      <h3>Everything is included</h3>
+      <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">FULL EDITION</div>
+      <p class="small" style="margin:6px 0">&#10003; Unlimited entries, full history<br>&#10003; Your own work categories<br>&#10003; Total hours + progress to your goal<br>&#10003; Employer &amp; supervisor per entry<br>&#10003; Per-category breakdown<br>&#10003; Printable sign-off summary (PDF)<br>&#10003; CSV export, backup &amp; restore</p>
+      <p class="small muted" style="margin:6px 0">No in-app purchases, nothing held back.</p>
     </div>
     <div class="card"><h3>How to use Apprentice Hours Log</h3>
       <ol class="howto">
@@ -141,7 +141,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>Add the employer and the supervisor for that shift — they are the people who can sign for it.</li>
         <li>Shape the category list in Breakdown: add the categories your program counts, rename or remove the rest.</li>
         <li>Watch your total and goal progress build on Home.</li>
-        <li>With Pro, open Breakdown for hours by category and print the sign-off summary for your board or employer.</li>
+        <li>Open Breakdown for hours by category and print the sign-off summary for your board or employer.</li>
       </ol>
     </div>
     <div class="card"><h3>More tools from Mergify Studios</h3><div id="xtools-home"></div></div>
@@ -163,20 +163,17 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <button class="btn block" data-act="cat-add" style="margin-top:12px">Add a category</button>
     </div>
     <div class="card"><h3>Category breakdown</h3><div id="probreakdown"></div>
-      <div class="lock" id="breaklock"><p style="margin:0 0 8px"><strong>The full breakdown is Pro</strong></p>
-      <p class="small muted" style="margin:0 0 10px">Hours and share by category, the printable sign-off summary and CSV export — $0.99, one time.</p>
-      <button class="btn" data-act="go-more">See Pro</button></div>
+      <div class="lock" id="breaklock" style="display:none"><p style="margin:0 0 8px"><strong>Everything is included</strong></p>
+      <p class="small muted" style="margin:0 0 10px">Hours and share by category, the printable sign-off summary and CSV export are all included.</p>
+      <button class="btn" data-act="go-more">Open More</button></div>
     </div>
   </section>
 
   <section class="view" id="v-more">
-    <div class="card"><h3 id="prohead">Apprentice Hours Log Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring.</p>
+    <div class="card"><h3 id="prohead">Apprentice Hours Log — Full Edition</h3>
+      <p class="small" id="prodesc">Everything is included. No in-app purchases, nothing held back.</p>
       <div id="profeatures" class="small" style="margin:8px 0">&#10003; Unlimited entries — no 30-entry cap<br>&#10003; Per-category breakdown<br>&#10003; Printable PDF summary for licensing-board / employer sign-off<br>&#10003; CSV export<br>&#10003; Backup &amp; restore in a plain file you own</div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
       
-      <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
     </div>
     <div class="card"><h3>Your program</h3>
       <p class="tiny muted">Shown on your sign-off summary. Your goal is the licensing hours total your program requires — 8,000 is the common default.</p>
@@ -185,7 +182,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <label for="p-goal">Licensing goal (hours)</label><input id="p-goal" type="number" min="1" max="100000" step="1" inputmode="numeric">
       <button class="btn block" data-act="program-save" style="margin-top:14px">Save program</button>
     </div>
-    <div class="card"><h3>Export &amp; backup <span class="pill" style="margin-left:6px">PRO</span></h3>
+    <div class="card"><h3>Export &amp; backup</h3>
       <p class="small muted">Files are shared from this app on your iPhone — save or send them wherever you choose. The PDF summary is formatted for licensing-board / employer sign-off, with signature lines.</p>
       <button class="btn block" data-act="export-pdf">PDF sign-off summary</button>
       <button class="btn ghost block" data-act="export-csv" style="margin-top:8px">CSV of all entries</button>
@@ -195,7 +192,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     </div>
     <div class="card"><h3>Settings</h3>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
-      <div class="kv"><span>Pro status</span><span id="prostatus">Free</span></div>
+      <div class="kv"><span>Edition</span><span id="prostatus">Full edition</span></div>
       <div class="kv"><span>Entries stored</span><span class="num" id="more-count">0</span></div>
       <div class="kv"><span>Categories</span><span class="num" id="more-catcount">0</span></div>
       
@@ -241,7 +238,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <section class="view" id="v-privacy">
     <div class="backbar"><button class="backbtn" data-act="back"><span class="chev">&#8249;</span> More</button></div>
     <div class="card"><h3>What Apprentice Hours Log stores</h3>
-      <p class="small">Only what you type in, stored only on this phone: your hour entries (date, work category, hours, employer, supervisor and notes), your category list, your licensing goal, your name and trade for the summary, your display preference, and your Pro state.</p>
+      <p class="small">Only what you type in, stored only on this phone: your hour entries (date, work category, hours, employer, supervisor and notes), your category list, your licensing goal, your name and trade for the summary, your display preference.</p>
       <p class="small"><strong>Nothing is collected.</strong> The app works fully offline and contains no analytics, no advertising, no crash reporting and no third-party tracking. There is no account and no sign-up, and we operate no server for this app. The only links the app opens are App Store pages for our other apps, handed to the App Store app.</p>
       <p class="small">CSV files, PDF summaries and backups are created only when you tap them, shared from your phone, and go only where you send them. &ldquo;Erase everything&rdquo; deletes all local data immediately; uninstalling the app removes everything.</p>
       <p class="small">Apprentice Hours Log records the hours you enter. It does not verify hours, certify training, or speak for any licensing board or employer.</p>
@@ -266,10 +263,10 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
 
 <div class="sheet" id="sheet-pro"><div class="scrim" data-act="pro-close"></div><div class="panel">
   <button class="backbtn" data-act="pro-close"><span class="chev">&#8249;</span> Close</button>
-  <h3>Apprentice Hours Log Pro</h3>
-  <p class="small muted" style="margin-top:6px">Free keeps 30 entries. Pro is $0.99, one time — no subscription, ever.</p>
+  <h3>Apprentice Hours Log — Full Edition</h3>
+  <p class="small muted" style="margin-top:6px">Everything is included — unlimited entries, no cap. No in-app purchases, nothing held back.</p>
   <p class="small" style="margin:10px 0">&#10003; Unlimited entries<br>&#10003; Per-category breakdown<br>&#10003; Printable PDF sign-off summary<br>&#10003; CSV export, backup &amp; restore</p>
-  <button class="btn block" data-act="go-more">See Pro in More</button>
+  <button class="btn block" data-act="go-more">Open More</button>
   
 </div></div>
 
@@ -290,8 +287,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
           goalHours, name, trade, theme}
    Entry: {id, date 'YYYY-MM-DD', category, minutes, employer,
            supervisor, note}
-   Pro: localStorage 'apprenticelog_pro' === '1' + '_src'
-        ('purchase'). */
+   Edition: FULL EDITION (2026-12-28) — $1.99 paid-upfront; everything is
+        included, isPro pinned true, no purchase/restore flow ships on iOS. */
 var LS='apprenticelog_v1', LSP='apprenticelog_pro', LSPS='apprenticelog_pro_src';
 var FREE_LIMIT=30;
 var DEFAULT_GOAL=8000;
@@ -320,7 +317,7 @@ function load(){try{var s=JSON.parse(localStorage.getItem(LS));
     theme:(s.theme==='light'?'light':'dark')}}}catch(e){}
   return blankState()}
 function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -357,7 +354,7 @@ function weekMinutes(){var ws=weekStart(todayStr());return S.entries.filter(func
 /* ---------------- billing (native pushes state) --------------------- */
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore()}catch(e){}};
+window.__onBilling=function(){};
 window.__onNativeResume=function(){render()};
 
 /* ---------------- more tools + review prompt ----------------------- */
@@ -440,7 +437,7 @@ function askConfirm(title,body,yesLabel,cb){$('cf-title').textContent=title;$('c
 /* ---------------- render -------------------------------------------- */
 function render(){renderHome();renderLog();renderBreakdown();renderMore();
   $('fab').classList.toggle('on',(curView==='home'||curView==='log')&&!subView);
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); chip.textContent='FULL EDITION';chip.classList.add('owned')
   document.documentElement.dataset.theme=S.theme||'dark';
   $('xtools-home').innerHTML=xtoolsHtml(); $('xtools-more').innerHTML=xtoolsHtml();
 }
@@ -452,7 +449,7 @@ function renderHome(){
   $('goaltext').textContent=g.reached
     ? ('Goal reached — '+fmtHours(g.totalMin)+' of '+g.goalHours.toLocaleString('en-US')+' hours ('+g.pct+'%). '+(g.overMin>0?('That is '+fmtHours(g.overMin)+' hours past your goal.'):''))
     : (fmtHours(g.totalMin)+' of '+g.goalHours.toLocaleString('en-US')+' hours — '+g.pct+'% of your licensing goal');
-  $('stat-total').textContent=isPro()?String(S.entries.length):(S.entries.length+'/'+FREE_LIMIT);
+  $('stat-total').textContent=String(S.entries.length);
   $('stat-week').textContent=fmtHours(weekMinutes());
   $('stat-left').textContent=fmtHoursInt(g.remainingMin);
 }
@@ -460,11 +457,7 @@ function renderLog(){
   var list=newest(), box=$('entrylist');
   $('logempty').style.display=list.length?'none':'';
   var cs=$('capstrip');
-  if(isPro()){cs.style.display='none'}
-  else{cs.style.display='';
-    cs.innerHTML=(list.length>=FREE_LIMIT)
-      ? '<strong>Free plan full — '+list.length+' of '+FREE_LIMIT+' entries.</strong> Pro keeps unlimited entries. <button class="btn" style="min-height:40px; padding:6px 14px; margin-left:8px" data-act="go-more">See Pro</button>'
-      : 'Free plan: <strong>'+list.length+' of '+FREE_LIMIT+'</strong> entries kept on this phone.'}
+  cs.style.display='none';
   var html='', lastDay='';
   list.forEach(function(e){
     if(e.date!==lastDay){html+='<div class="dayhead">'+esc(fmtDate(e.date))+'</div>';lastDay=e.date}
@@ -483,10 +476,9 @@ function renderBreakdown(){
   names.forEach(function(c){
     html+='<button class="session" data-act="cat-open" data-name="'+esc(c)+'"><span class="nums">'+fmtHours(totals[c])+'<span class="u">HOURS</span></span><span><strong>'+esc(c)+'</strong></span><span class="meta">tap to rename</span></button>'});
   $('catlist').innerHTML=html||'<p class="small muted">No categories yet.</p>';
-  var pro=isPro();
-  $('breaklock').style.display=pro?'none':'';
+  var pro=true;
+  $('breaklock').style.display='none';
   var box=$('probreakdown');
-  if(!pro){box.innerHTML='';return}
   var g=goalProgress(), tot=g.totalMin||1;
   var t='<table><tr><th>Category</th><th>Entries</th><th>Hours</th><th>Share</th></tr>';
   names.forEach(function(c){var n=S.entries.filter(function(e){return e.category===c}).length;
@@ -504,27 +496,16 @@ function renderMore(){
   $('more-count').textContent=S.entries.length;
   $('more-catcount').textContent=S.categories.length;
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
-  $('prostatus').textContent=isPro()?'Pro — purchased':'Free';
+  $('prostatus').textContent='Full edition — everything included';
+  $('prodesc').textContent='Everything is included — unlimited entries, the category breakdown, the PDF sign-off summary, CSV, backup and restore. No in-app purchases, nothing held back.';
   fillProgramForm();
-  var bn=$('buybtn');
-  if(isPro()){bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';$('prodesc').textContent='Pro is active on this device — unlimited entries, the category breakdown, the PDF sign-off summary, CSV, backup and restore are all yours, forever.'}
-  else{bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99'}
-  billingNote();
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="The App Store isn't reachable on this device, so checkout is unavailable here. On your iPhone, this button checks out through the App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through the App Store on this device.'}
-  else{el.textContent=''}}
 </script>
 
 <script>
 "use strict";
 /* ---------------- add / edit entry ---------------------------------- */
-function canAdd(){return isPro()||S.entries.length<FREE_LIMIT}
+function canAdd(){return true}
 function fillCatSelect(sel){
   var o=$('f-cat'); o.innerHTML='';
   S.categories.forEach(function(c){var op=document.createElement('option');op.value=c;op.textContent=c;o.appendChild(op)});
@@ -740,17 +721,15 @@ document.addEventListener('click',function(e){
     if(used){catError('This category has '+used+' entr'+(used===1?'y':'ies')+' — reassign or delete them first.');return}
     if(S.categories.length<=1){catError('Keep at least one category.');return}
     askConfirm('Delete this category?','"'+nm+'" will be removed from your category list.','Delete category',function(){S.categories=S.categories.filter(function(c){return c!==nm});save();window.PRBack();toast('Category deleted')})}}
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy()}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore()}
   else if(act==='program-save'){
     var g=parseInt($('p-goal').value,10);
     if(!(Number.isInteger(g)&&g>=1&&g<=100000)){toast('Goal must be a whole number of hours, 1 to 100,000');return}
     S.name=$('p-name').value.trim().slice(0,80); S.trade=$('p-trade').value.trim().slice(0,60); S.goalHours=g;
     save(); render(); toast('Program saved')}
-  else if(act==='export-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!S.entries.length){toast('Log an entry first');return} download('apprenticelog-entries.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV ready to share')}
-  else if(act==='export-pdf'){if(!isPro()){toast('The PDF summary is Pro');return} if(!S.entries.length){toast('Log an entry first');return} download('apprenticelog-summary.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF summary ready to share')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-csv'){if(!isPro()){toast('CSV export unavailable');return} if(!S.entries.length){toast('Log an entry first');return} download('apprenticelog-entries.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV ready to share')}
+  else if(act==='export-pdf'){if(!isPro()){toast('PDF summary unavailable');return} if(!S.entries.length){toast('Log an entry first');return} download('apprenticelog-summary.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF summary ready to share')}
+  else if(act==='backup'){if(!isPro()){toast('Backup unavailable');return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){toast('Restore unavailable');return} $('restorefile').click()}
   else if(act==='theme'){S.theme=(S.theme==='light')?'dark':'light';save();render()}
   else if(act==='privacy-open')openSub('privacy','more');
   else if(act==='erase'){askConfirm('Erase everything?','All entries on this phone will be deleted and your categories, goal and program details reset. This cannot be undone.','Erase everything',function(){var th=S.theme;S=blankState();S.theme=th;save();render();toast('Everything erased')})}
